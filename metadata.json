@@ -1,0 +1,7 @@
+{
+  "name": "MAP News Factory",
+  "description": "A professional bilingual news management system for national news agencies, featuring editorial workflows, rich-text editing, and production management in Arabic and French.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
